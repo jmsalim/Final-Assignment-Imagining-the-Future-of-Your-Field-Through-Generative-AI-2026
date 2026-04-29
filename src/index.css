@@ -1,0 +1,60 @@
+:root {
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #000000;
+  background-color: #FFFFFF;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "tnum" 1, "cv11" 1;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #FFFFFF;
+}
+
+#root { width: 100%; min-height: 100vh; }
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  height: 16px;
+}
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 1px;
+  background: #C8C8C8;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 12px;
+  width: 12px;
+  margin-top: -6px;
+  border-radius: 50%;
+  background: #000;
+  cursor: pointer;
+}
+
+input[type="checkbox"] { accent-color: #000; }
+
+::selection { background: #000; color: #FFF; }
+
+/* claim input: dark + opaque so users see it's fillable,
+   but disappears the moment they focus the field */
+#location-claim::placeholder {
+  color: #2a2a2a;
+  opacity: 1;
+}
+#location-claim::-webkit-input-placeholder { color: #2a2a2a; opacity: 1; }
+#location-claim::-moz-placeholder        { color: #2a2a2a; opacity: 1; }
+
+#location-claim:focus::placeholder              { color: transparent; }
+#location-claim:focus::-webkit-input-placeholder { color: transparent; }
+#location-claim:focus::-moz-placeholder         { color: transparent; }
