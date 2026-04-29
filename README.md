@@ -1,4 +1,4 @@
-# Lab Assignment 7. Writing/Research Assignment 3
+# Writing/Research Assignment 3
 ## *Imagining the Future of Your Field Through Generative AI* (2026)
 
 > **Track B - (Design &) Implement a Product**
